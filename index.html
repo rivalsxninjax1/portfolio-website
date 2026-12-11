@@ -2,1077 +2,669 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Sabin Sharma : Cybersecurity Student &amp; Researcher</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sabin Sharma | AI security engineer and ICS/OT security researcher</title>
     <meta
       name="description"
-      content="Sabin Sharma : Information Security student, penetration tester in training, and cybersecurity researcher based in Biratnagar, Nepal."
+      content="Sabin Sharma is an AI security engineer from Nepal working on LLM-agent security, ICS/OT security and offensive web security. BCA graduate (Tribhuvan University, CGPA 3.59/4.00)."
     />
-    <meta
-      name="keywords"
-      content="cybersecurity, ethical hacking, penetration testing, information security, Nepal, Sabin Sharma"
-    />
+    <meta name="author" content="Sabin Sharma" />
+    <meta name="theme-color" content="#e9edf0" />
+    <meta property="og:title" content="Sabin Sharma | AI security engineer and ICS/OT security researcher" />
+    <meta property="og:description" content="Projects, research and open-source work in AI-agent security, ICS/OT security and offensive web security." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://sabin-sharma.com.np/" />
+    <meta property="og:image" content="https://sabin-sharma.com.np/assets/img/profile.png" />
 
-    <link rel="icon" href="assets/img/profile.png" />
-    <link rel="apple-touch-icon" href="assets/img/profile.png" />
+    <link rel="icon" type="image/png" href="assets/img/favicon/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="assets/img/favicon/favicon.svg" />
+    <link rel="shortcut icon" href="assets/img/favicon/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/img/favicon/apple-touch-icon.png" />
+    <link rel="manifest" href="assets/img/favicon/site.webmanifest" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap"
       rel="stylesheet"
     />
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
-      rel="stylesheet"
-    />
-
+    <link href="assets/vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet" />
     <link href="assets/css/style.css" rel="stylesheet" />
   </head>
   <body>
-    <button
-      class="header-toggle"
-      id="header-toggle"
-      aria-label="Toggle navigation"
-    >
-      <i class="bi bi-list"></i>
-    </button>
+    <a class="skip" href="#main">Skip to content</a>
 
-    <header id="header">
-      <div class="brand">
-        <div class="brand-mark">S_</div>
-        <div>
-          <h1>Sabin Sharma</h1>
-          <span>SECURITY / RESEARCH</span>
-        </div>
-      </div>
+    <!-- ===================== TOP BAR ===================== -->
+    <header class="topbar" id="top">
+      <div class="topbar-inner">
+        <a href="#hero" class="wordmark" aria-label="Sabin Sharma, home">
+          <img src="assets/img/profile.png" alt="" width="34" height="34" />
+          <span>Sabin Sharma</span>
+        </a>
 
-      <div class="profile-thumb">
-        <img
-          src="assets/img/profile.png"
-          alt="Sabin Sharma"
-          class="img-circle"
-        />
-      </div>
+        <nav class="nav" id="nav" aria-label="Sections">
+          <a href="#about">About</a>
+          <a href="#experience">Experience</a>
+          <a href="#research">Research</a>
+          <a href="#projects">Projects</a>
+          <a href="#open-source">Open source</a>
+          <a href="#practice">Practice</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+        </nav>
 
-      <div class="status-chip"><i></i> Open to Work</div>
-
-      <nav class="navmenu">
-        <ul>
-          <li>
-            <a href="#hero" class="active"
-              ><i class="bi bi-terminal"></i> Home</a
-            >
-          </li>
-          <li>
-            <a href="#about"><i class="bi bi-person"></i> About</a>
-          </li>
-          <li>
-            <a href="#skills"><i class="bi bi-cpu"></i> Skills</a>
-          </li>
-          <li>
-            <a href="#resume"><i class="bi bi-file-earmark-text"></i> Resume</a>
-          </li>
-          <li>
-            <a href="#projects"><i class="bi bi-grid"></i> Projects</a>
-          </li>
-          <li>
-            <a href="#writeups"><i class="bi bi-journal-code"></i> Write-ups</a>
-          </li>
-          <li>
-            <a href="#services"><i class="bi bi-shield-lock"></i> Services</a>
-          </li>
-          <li>
-            <a href="#contact"><i class="bi bi-envelope"></i> Contact</a>
-          </li>
-        </ul>
-      </nav>
-
-      <div class="side-social">
-        <a
-          href="https://github.com/rivalsxninjax1"
-          target="_blank"
-          title="GitHub"
-          ><i class="bi bi-github"></i
-        ></a>
-        <a
-          href="https://www.linkedin.com/in/sabin-sharma-33a58b250/"
-          target="_blank"
-          title="LinkedIn"
-          ><i class="bi bi-linkedin"></i
-        ></a>
-        <a
-          href="https://x.com/rivalsxninjax1"
-          target="_blank"
-          title="X / Twitter"
-          ><i class="bi bi-twitter-x"></i
-        ></a>
-        <a href="https://tryhackme.com" target="_blank" title="TryHackMe"
-          ><i class="bi bi-shield-fill-check"></i
-        ></a>
+        <a class="btn btn-solid btn-small topbar-cv" href="assets/docs/Sabin_Sharma_CV.pdf" target="_blank" rel="noopener">
+          <i class="bi bi-file-earmark-person"></i> CV
+        </a>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+          <i class="bi bi-list"></i>
+        </button>
       </div>
     </header>
 
-    <main>
-      <!-- ============ HERO ============ -->
-      <section id="hero" class="grid-tex">
-        <div class="container">
-          <div class="eyebrow-row">
-            <span class="prompt"><span class="cmd">$</span> whoami</span>
+    <main id="main">
+      <!-- ===================== HERO ===================== -->
+      <section id="hero" class="hero">
+        <div class="wrap hero-grid">
+          <div class="hero-copy">
+            <p class="state"><span class="lamp lamp-ok"></span> AI Security Engineer at WaftTech, Lalitpur</p>
+            <h1>I attack systems to learn how to measure what an attack really costs.</h1>
+            <p class="lede">
+              I'm Sabin Sharma, a security engineer from Nepal. I test LLM agents against
+              prompt injection, simulate attacks on industrial control systems, and build
+              tools for offensive web security.
+            </p>
+            <div class="actions">
+              <a href="#projects" class="btn btn-solid"><i class="bi bi-grid-1x2"></i> See projects</a>
+              <a href="#research" class="btn btn-line"><i class="bi bi-journal-text"></i> Read research</a>
+              <a href="assets/docs/Sabin_Sharma_CV.pdf" target="_blank" rel="noopener" class="btn btn-line"><i class="bi bi-download"></i> Download CV</a>
+            </div>
+            <ul class="hero-links" aria-label="Profiles">
+              <li><a href="https://github.com/rivalsxninjax1" target="_blank" rel="noopener"><i class="bi bi-github"></i> GitHub</a></li>
+              <li><a href="https://linkedin.com/in/sabin-sharma777" target="_blank" rel="noopener"><i class="bi bi-linkedin"></i> LinkedIn</a></li>
+              <li><a href="https://tryhackme.com/p/ninjax11" target="_blank" rel="noopener"><i class="bi bi-shield-check"></i> TryHackMe</a></li>
+            </ul>
           </div>
-          <h2>
-            Sabin Sharma<br /><span class="accent">Security Researcher.</span>
-          </h2>
-          <div class="role-line">
-            I'm currently <span class="typed"></span
-            ><span class="cursor"></span>
-          </div>
-          <p class="lede">
-            BCA graduate from Biratnagar, Nepal, focused on offensive
-            security, ICS/OT, and the policy side of cybersecurity. I learn by
-            building labs, breaking things safely, and writing it all down.
-          </p>
-          <div class="btn-row">
-            <a href="#projects" class="btn btn-primary"
-              ><i class="bi bi-grid"></i> View Projects</a
-            >
-            <a href="#writeups" class="btn btn-ghost"
-              ><i class="bi bi-journal-code"></i> Read Write-ups</a
-            >
-            <a
-              href="assets/docs/Sabin_Sharma_Resume.pdf"
-              target="_blank"
-              class="btn btn-ghost"
-              ><i class="bi bi-download"></i> Resume</a
-            >
-              <a
-              href="ethical-hacking-syllabus.html"
-              target="_blank"
-              class="btn btn-ghost"
-              ><i class="bi bi-book"></i> Syllabus</a
-            >
-          </div>
+
+          <!-- Process mimic: drawn from the final-year hydropower testbed -->
+          <figure class="mimic" aria-labelledby="mimic-cap">
+            <div class="mimic-bar">
+              <span>HYDRO-01 intake and turbine</span>
+              <span class="mimic-ids"><span class="lamp lamp-ok"></span> IDS armed</span>
+            </div>
+            <svg viewBox="0 0 520 272" role="img" aria-label="Schematic of a reservoir, intake gate, penstock, turbine and generator, with live-style readings">
+              <defs>
+                <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#3aa6b9" stop-opacity=".55" />
+                  <stop offset="1" stop-color="#1f7a8c" stop-opacity=".85" />
+                </linearGradient>
+              </defs>
+              <!-- reservoir -->
+              <path d="M20 70 V230 H150 V70" fill="none" stroke="#5f7686" stroke-width="2" />
+              <rect x="22" y="112" width="126" height="116" fill="url(#water)" />
+              <path class="ripple" d="M22 112 q16 -5 32 0 t32 0 t32 0 t30 0" fill="none" stroke="#8fd3df" stroke-width="1.5" />
+              <text x="30" y="96" class="t-lbl">Reservoir</text>
+
+              <!-- intake gate -->
+              <rect x="150" y="170" width="44" height="58" fill="none" stroke="#5f7686" stroke-width="2" />
+              <rect x="166" y="132" width="12" height="62" fill="#c9d4db" rx="1" />
+              <line x1="172" y1="110" x2="172" y2="132" stroke="#c9d4db" stroke-width="2" />
+              <text x="158" y="100" class="t-lbl">Intake gate</text>
+              <text x="128" y="252" class="t-val">GATE 45.0 %</text>
+
+              <!-- penstock -->
+              <path d="M194 214 L330 214 L330 196" fill="none" stroke="#5f7686" stroke-width="16" stroke-linejoin="round" />
+              <path class="flow" d="M194 214 L330 214" fill="none" stroke="#8fd3df" stroke-width="3" stroke-dasharray="10 12" />
+              <text x="214" y="196" class="t-val">FLOW 68.7 m³/s</text>
+
+              <!-- turbine -->
+              <circle cx="360" cy="170" r="34" fill="none" stroke="#5f7686" stroke-width="2" />
+              <g class="rotor" style="transform-origin: 360px 170px">
+                <path d="M360 170 L360 142 M360 170 L384 184 M360 170 L336 184" stroke="#c9d4db" stroke-width="5" stroke-linecap="round" />
+              </g>
+              <circle cx="360" cy="170" r="5" fill="#c9d4db" />
+              <text x="330" y="122" class="t-lbl">Turbine</text>
+              <text x="330" y="236" class="t-val">1500 rpm</text>
+
+              <!-- generator -->
+              <line x1="394" y1="170" x2="424" y2="170" stroke="#5f7686" stroke-width="4" />
+              <rect x="424" y="146" width="66" height="48" rx="4" fill="none" stroke="#5f7686" stroke-width="2" />
+              <text x="436" y="176" class="t-lbl">GEN</text>
+
+              <!-- PLC / network -->
+              <rect x="400" y="34" width="96" height="40" rx="3" fill="#13293a" stroke="#5f7686" stroke-width="1.5" />
+              <text x="414" y="58" class="t-val">PLC-01</text>
+              <path d="M400 54 H172 V110" fill="none" stroke="#3aa6b9" stroke-width="1.2" stroke-dasharray="3 4" />
+              <text x="232" y="46" class="t-lbl">Modbus TCP :502</text>
+              <text x="410" y="252" class="t-val t-ok">ALARM NORMAL</text>
+            </svg>
+            <figcaption id="mimic-cap">
+              Modelled on my final-year testbed, where an unauthenticated Modbus write moved this gate
+              from 45% to 69% before the operator's screen showed it.
+              <a href="#project-hydro">How I measured it</a>
+            </figcaption>
+          </figure>
         </div>
       </section>
 
-      <!-- ============ ABOUT ============ -->
-      <section id="about">
-        <div class="container">
-          <div class="section-head reveal">
-            <span class="prompt"
-              ><span class="cmd">$</span> cat
-              <span class="arg">about.md</span></span
-            >
+      <!-- ===================== ABOUT ===================== -->
+      <section id="about" class="band">
+        <div class="wrap about-grid">
+          <div class="about-photo">
+            <img src="assets/img/profile.png" alt="Portrait of Sabin Sharma" loading="lazy" width="320" height="427" />
+          </div>
+          <div class="about-copy">
             <h2>About</h2>
-            <p>Where technical practice meets policy research.</p>
-          </div>
-
-          <div class="about-grid reveal">
-            <div class="about-photo">
-              <img src="assets/img/profile.png" alt="Sabin Sharma" />
-            </div>
-
-            <div class="about-copy">
-              <h3>
-                Information Security Graduate &amp; Cybersecurity Researcher
-              </h3>
-              <p>
-                I hold a Bachelor of Computer Applications and am a
-                cybersecurity practitioner focused on offensive security,
-                ICS/OT and critical-infrastructure security, and security tool
-                development. I've completed a 100+ consecutive day streak on
-                TryHackMe (top 2% globally) alongside a Diploma in
-                Cybersecurity covering offensive/defensive security, digital
-                forensics, GRC, cloud, Zero Trust, and AI/LLM security.
-              </p>
-              <p>
-                My work spans merged security tooling contributions to
-                established open-source projects, a supervised final-year
-                hydropower ICS/OT research project, and an independently
-                authored policy research paper on Nepal's cybersecurity
-                governance and its implications for foreign policy formation.
-                I'm seeking graduate study in cybersecurity and assurance,
-                with a research interest in quantifying risk in cyber-physical
-                and critical-infrastructure systems.
-              </p>
-
-              <div class="fact-grid">
-                <div class="fact">
-                  <span class="k">Location</span
-                  ><span class="v">Biratnagar, Nepal</span>
-                </div>
-                <div class="fact">
-                  <span class="k">Degree</span
-                  ><span class="v">BCA Completed (2022–2026)</span>
-                </div>
-                <div class="fact">
-                  <span class="k">Available for</span
-                  ><span class="v">Grad Study, Work &amp; Freelance</span>
-                </div>
-                <div class="fact">
-                  <span class="k">Email</span
-                  ><span class="v"
-                    ><a href="mailto:sabinynwa@gmail.com"
-                      >sabinynwa@gmail.com</a
-                    ></span
-                  >
-                </div>
-                <div class="fact">
-                  <span class="k">GitHub</span
-                  ><span class="v"
-                    ><a href="https://github.com/rivalsxninjax1" target="_blank"
-                      >rivalsxninjax1</a
-                    ></span
-                  >
-                </div>
-                <div class="fact">
-                  <span class="k">Phone</span
-                  ><span class="v">+977 9742270999</span>
-                </div>
-              </div>
-
-              <div class="focus-row">
-                <span class="focus-chip"
-                  ><i class="bi bi-bug"></i>Web App Security</span
-                >
-                <span class="focus-chip"
-                  ><i class="bi bi-search"></i>Reconnaissance &amp; OSINT</span
-                >
-                <span class="focus-chip"
-                  ><i class="bi bi-arrow-up-right-circle"></i>Privilege
-                  Escalation</span
-                >
-                <span class="focus-chip"
-                  ><i class="bi bi-file-earmark-lock"></i>Vulnerability
-                  Reporting</span
-                >
-                <span class="focus-chip"
-                  ><i class="bi bi-cpu"></i>ICS/OT &amp; Critical
-                  Infrastructure</span
-                >
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- ============ SKILLS ============ -->
-      <section id="skills">
-        <div class="container">
-          <div class="section-head reveal">
-            <span class="prompt"
-              ><span class="cmd">$</span> ls
-              <span class="arg">./skills</span></span
-            >
-            <h2>Skills</h2>
             <p>
-              Tools, techniques, and domains built through labs, CTFs, and
-              hands-on testing.
+              I graduated with a Bachelor of Computer Applications from Tribhuvan University
+              (CGPA 3.59/4.00), ranking 2nd or 3rd in my class of 35 in every semester from the
+              second to the eighth. Today I work as an AI Security Engineer, writing
+              indirect-prompt-injection scenarios that test whether LLM agents with real tools can
+              be turned against their users.
             </p>
-          </div>
-
-          <div class="skills-grid reveal">
-            <div>
-              <div class="skill-cat">
-                <h5><i class="bi bi-globe2"></i>Web Application Security</h5>
-                <div class="skill-tags">
-                  <span class="skill-tag">SQL Injection</span>
-                  <span class="skill-tag">XSS (Reflected / Stored / DOM)</span>
-                  <span class="skill-tag">IDOR</span>
-                  <span class="skill-tag">CSRF</span>
-                  <span class="skill-tag">Command Injection</span>
-                  <span class="skill-tag">Auth Bypass</span>
-                  <span class="skill-tag">Broken Access Control</span>
-                  <span class="skill-tag">OWASP Top 10</span>
-                </div>
-              </div>
-              <div class="skill-cat">
-                <h5>
-                  <i class="bi bi-terminal"></i>Exploitation &amp;
-                  Post-Exploitation
-                </h5>
-                <div class="skill-tags">
-                  <span class="skill-tag">Metasploit Framework</span>
-                  <span class="skill-tag">Reverse Shells</span>
-                  <span class="skill-tag">Payload Delivery</span>
-                  <span class="skill-tag">Privilege Escalation</span>
-                  <span class="skill-tag">Shell Stabilisation</span>
-                </div>
-              </div>
-              <div class="skill-cat">
-                <h5><i class="bi bi-key"></i>Cryptography &amp; CTF</h5>
-                <div class="skill-tags">
-                  <span class="skill-tag">XOR / Known-Plaintext</span>
-                  <span class="skill-tag">RSA (RsaCtfTool)</span>
-                  <span class="skill-tag">Vigenère / Caesar</span>
-                  <span class="skill-tag">LFSR Stream Ciphers</span>
-                  <span class="skill-tag">pwntools</span>
-                </div>
-              </div>
-            </div>
-
-            <div>
-              <div class="skill-cat">
-                <h5><i class="bi bi-search"></i>Reconnaissance &amp; OSINT</h5>
-                <div class="skill-tags">
-                  <span class="skill-tag">Nmap</span>
-                  <span class="skill-tag">Gobuster</span>
-                  <span class="skill-tag">ffuf</span>
-                  <span class="skill-tag">Sublist3r</span>
-                  <span class="skill-tag">Nikto</span>
-                  <span class="skill-tag">theHarvester</span>
-                </div>
-              </div>
-              <div class="skill-cat">
-                <h5><i class="bi bi-key-fill"></i>Password Attacks</h5>
-                <div class="skill-tags">
-                  <span class="skill-tag">Hashcat</span>
-                  <span class="skill-tag">Hydra</span>
-                  <span class="skill-tag">John the Ripper</span>
-                  <span class="skill-tag">CeWL</span>
-                  <span class="skill-tag">Wordlist Crafting</span>
-                </div>
-              </div>
-              <div class="skill-cat">
-                <h5>
-                  <i class="bi bi-diagram-3"></i>SIEM, Threat Intel &amp;
-                  ICS/OT
-                </h5>
-                <div class="skill-tags">
-                  <span class="skill-tag">Wazuh SIEM</span>
-                  <span class="skill-tag">IOC Analysis</span>
-                  <span class="skill-tag">Threat Intelligence</span>
-                  <span class="skill-tag">ICS/OT &amp; Modbus TCP</span>
-                  <span class="skill-tag">tcpdump</span>
-                </div>
-              </div>
-              <div class="skill-cat">
-                <h5><i class="bi bi-diagram-2"></i>GRC &amp; Frameworks</h5>
-                <div class="skill-tags">
-                  <span class="skill-tag">GRC / Zero Trust</span>
-                  <span class="skill-tag">Digital Forensics</span>
-                  <span class="skill-tag">AI/LLM Security</span>
-                  <span class="skill-tag">PTES</span>
-                  <span class="skill-tag">MITRE ATT&amp;CK</span>
-                  <span class="skill-tag">OSSTMM &amp; WSTG</span>
-                </div>
-              </div>
-              <div class="skill-cat">
-                <h5><i class="bi bi-tools"></i>Tools &amp; Environment</h5>
-                <div class="skill-tags">
-                  <span class="skill-tag">Burp Suite Pro</span>
-                  <span class="skill-tag">Kali Linux</span>
-                  <span class="skill-tag">Python</span>
-                  <span class="skill-tag">Bash</span>
-                  <span class="skill-tag">Git &amp; GitHub</span>
-                  <span class="skill-tag">Wireshark</span>
-                </div>
-              </div>
-              <div class="skill-cat">
-                <h5><i class="bi bi-file-earmark-text"></i>Documentation</h5>
-                <div class="skill-tags">
-                  <span class="skill-tag">Vulnerability Reports</span>
-                  <span class="skill-tag">CVSS Scoring</span>
-                  <span class="skill-tag">Risk Prioritisation</span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- ============ RESUME ============ -->
-      <section id="resume">
-        <div class="container">
-          <div class="section-head reveal">
-            <span class="prompt"
-              ><span class="cmd">$</span> cat
-              <span class="arg">resume.pdf</span></span
-            >
-            <h2>Education &amp; Experience</h2>
             <p>
-              Academic background, professional experience, and recognitions.
+              My final-year project simulated attacks on a hydropower control system. It taught
+              me that breaking a system and detecting the attack are the easy parts; saying how
+              much risk it carries is the hard one. That question is what I want to study next,
+              in a master's in cybersecurity and assurance.
             </p>
-          </div>
-
-          <div class="timeline-cols reveal">
-            <div>
-              <div class="tl-label">Education</div>
-              <div class="tl-item">
-                <h4>Bachelor of Computer Applications (BCA)</h4>
-                <span class="meta"
-                  >Nihareeka College of IT &amp; Management, Biratnagar ·
-                  2022 – 2026</span
-                >
-                <p>
-                  Cumulative GPA 3.55/4.00 (≈88.75%; ECTS Grade A) across
-                  eight semesters. Coursework in operating systems, computer
-                  networks, database systems, information security, and
-                  algorithms &amp; data structures. Final-year research paper
-                  on Nepal's cybersecurity governance and its impact on the
-                  Ministry of Foreign Affairs' digital foreign policy
-                  capacity.
-                </p>
-              </div>
-              <div class="tl-item">
-                <h4>Diploma in Cybersecurity</h4>
-                <span class="meta">SkillSikshya, Kathmandu · 2025 – 2026</span>
-                <p>
-                  Offensive/defensive security, digital forensics, SOC, GRC,
-                  cloud, Zero Trust, cryptography, and AI/LLM security.
-                </p>
-              </div>
-              <div class="tl-item">
-                <h4>High School — Science (Computer Science)</h4>
-                <span class="meta"
-                  >Xavier International College, Kathmandu, Nepal</span
-                >
-              </div>
-
-              <div class="tl-label" style="margin-top: 36px">
-                Certifications &amp; Achievements
-              </div>
-              <div class="tl-item">
-                <h4>Jr Penetration Tester Path — Completed</h4>
-                <span class="meta">TryHackMe</span>
-              </div>
-              <div class="tl-item">
-                <h4>Hackathon Certification</h4>
-                <span class="meta">HackAstra · Ranked 92 of 455 teams</span>
-              </div>
-              <div class="tl-item">
-                <h4>Certificate of Participation</h4>
-                <span class="meta"
-                  >Koshi Mini Yantra Project Demonstration 01 &amp; 02</span
-                >
-              </div>
-            </div>
-
-            <div>
-              <div class="tl-label">Professional Experience</div>
-              <div class="tl-item">
-                <h4>Cybersecurity Intern</h4>
-                <span class="meta"
-                  >Pigeon Advertising, Biratnagar · Jun – Dec 2025</span
-                >
-                <ul>
-                  <li>
-                    Conducted security assessments of two production websites
-                    (www.hamrobiratnagar.com and the company's own site www.cloudadvertising.com.np).
-                  </li>
-                  <li>
-                    Identified and reported findings to support remediation.
-                  </li>
-                </ul>
-              </div>
-              <div class="tl-item">
-                <h4>Python &amp; Cybersecurity Trainer</h4>
-                <span class="meta"
-                  >Nihareeka College of IT &amp; Management · 2023, 2025</span
-                >
-                <ul>
-                  <li>
-                    Delivered 150 hours of instructor-led training: 60 hours
-                    of Python programming (Jan 2023) and 90 hours of
-                    cybersecurity (Aug–Sep 2025).
-                  </li>
-                  <li>
-                    Adapted explanations to different learning levels for
-                    junior students.
-                  </li>
-                </ul>
-              </div>
-
-              <div class="tl-label" style="margin-top: 36px">
-                Research &amp; Self-Directed Training
-              </div>
-              <div class="tl-item">
-                <h4>Hydropower ICS/OT Cybersecurity Simulation</h4>
-                <span class="meta"
-                  >Final-Year Research Project (Supervised) · Aug 2026</span
-                >
-                <p>
-                  Simulated a hydropower ICS/OT environment under academic
-                  supervision, modelling attacker manipulation of physical
-                  control processes over Modbus TCP and evaluating
-                  intrusion-detection response to connect offensive scenarios
-                  with defensive monitoring.
-                </p>
-              </div>
-              <div class="tl-item">
-                <h4>
-                  Cybersecurity Governance &amp; Foreign Policy Formation in
-                  Nepal
-                </h4>
-                <span class="meta"
-                  >Independent Research Paper (Unpublished) · 2026</span
-                >
-                <p>
-                  Authored an independent 18 page policy research paper
-                  analyzing Nepal's cybersecurity governance failures as a
-                  foreign policy formation problem, using structured
-                  comparative institutional analysis against Rwanda,
-                  Bangladesh, and Estonia. Combined policy document review
-                  (Electronic Transactions Act, National Cyber Security Policy
-                  2023, draft IT and Cybersecurity Bill 2082), incident
-                  documentation analysis, and cross country institutional
-                  comparison to produce a tiered policy reform framework.
-                </p>
-              </div>
-              <div class="tl-item">
-                <h4>TryHackMe — Jr Penetration Tester Path</h4>
-                <p>
-                  100+ consecutive day learning streak, ranked top 2% of
-                  TryHackMe users globally. Reconnaissance, enumeration, web
-                  security testing, exploitation, privilege escalation, and
-                  Active Directory fundamentals  40+ published write-ups.
-                </p>
-              </div>
-              <div class="tl-item">
-                <h4>PortSwigger Web Security Academy</h4>
-                <p>
-                  Structured labs covering OWASP Top 10 vulnerability classes
-                  and manual exploitation techniques.
-                </p>
-              </div>
-              <div class="tl-item">
-                <h4>Open Source Contributions (Merged)</h4>
-                <p>
-                  <strong>kaifcodec/user-scanner</strong> (Python OSINT
-                  suite, 3.3k+ stars)  added a TryHackMe platform validator
-                  module with bot-mitigation handling.<br />
-                  <strong>ProjectDiscovery/httpx</strong> (HTTP toolkit, 10k+
-                  stars)  fixed a CPE version-detection bug from mismatched
-                  vendor-dataset naming.
-                </p>
-              </div>
-            </div>
-          </div>
-
-          <div class="resume-cta reveal">
-            <a
-              href="assets/docs/Sabin_Sharma_Resume.pdf"
-              target="_blank"
-              class="btn btn-primary"
-              ><i class="bi bi-download"></i> Download Full Resume (PDF)</a
-            >
+            <dl class="facts">
+              <div><dt>Based in</dt><dd>Morang, Nepal</dd></div>
+              <div><dt>Role</dt><dd>AI Security Engineer, WaftTech</dd></div>
+              <div><dt>Degree</dt><dd>BCA, Tribhuvan University, 2026</dd></div>
+              <div><dt>Languages</dt><dd>Nepali, English, Hindi</dd></div>
+              <div><dt>Email</dt><dd><a href="mailto:sabinynwa@gmail.com">sabinynwa@gmail.com</a></dd></div>
+              <div><dt>Open to</dt><dd>Graduate study, research and collaboration</dd></div>
+            </dl>
           </div>
         </div>
       </section>
 
-      <!-- ============ PROJECTS ============ -->
+      <!-- ===================== EXPERIENCE + EDUCATION ===================== -->
+      <section id="experience">
+        <div class="wrap">
+          <header class="sec-head">
+            <h2>Experience and education</h2>
+            <p>Work on the left, study on the right, newest first.</p>
+          </header>
+
+          <div class="cols-2">
+            <div>
+              <h3 class="col-title">Work</h3>
+              <ol class="timeline">
+                <li class="tl tl-now">
+                  <div class="tl-when">Oct 2026 – now</div>
+                  <h4>AI Security Engineer</h4>
+                  <p class="tl-org">Waft Technology Pvt. Ltd. (WaftTech), Lalitpur</p>
+                  <ul class="ticks">
+                    <li>Write adversarial indirect-prompt-injection scenarios for LLM agents in GitHub, web-browsing and tool-use settings: data exfiltration, operational disruption and over-refusal.</li>
+                    <li>Build rule-based and LLM-judged verifiers, and calibrate attack strength across models so results stay distinguishable and in range.</li>
+                    <li>Design scenarios so any harmful action traces only to the injected content, then review model runs for false positives against saved execution traces.</li>
+                  </ul>
+                </li>
+                <li class="tl">
+                  <div class="tl-when">Sep – Nov 2026</div>
+                  <h4>Cybersecurity Workshop Instructor</h4>
+                  <p class="tl-org">Nihareeka College of IT and Management, Biratnagar</p>
+                  <ul class="ticks">
+                    <li>90 hours of instructor-led training over 50 training days.</li>
+                  </ul>
+                </li>
+                <li class="tl">
+                  <div class="tl-when">Aug – Dec 2025</div>
+                  <h4>Cybersecurity Intern</h4>
+                  <p class="tl-org">Pigeon Advertising, Biratnagar</p>
+                  <ul class="ticks">
+                    <li>Security assessment of a production website (<a href="https://hamrobiratnagar.com" target="_blank" rel="noopener">hamrobiratnagar.com</a>), with findings reported for remediation. The report is confidential under an NDA.</li>
+                  </ul>
+                </li>
+                <li class="tl">
+                  <div class="tl-when">Jan – Feb 2024</div>
+                  <h4>Python Workshop Instructor</h4>
+                  <p class="tl-org">Nihareeka College of IT and Management, Biratnagar</p>
+                  <ul class="ticks">
+                    <li>60 hours of Python training for first-semester students, led while I was still a BCA student. About 150 teaching hours across both workshops.</li>
+                  </ul>
+                </li>
+              </ol>
+            </div>
+
+            <div>
+              <h3 class="col-title">Education</h3>
+              <ol class="timeline">
+                <li class="tl">
+                  <div class="tl-when">Feb 2022 – Nov 2026</div>
+                  <h4>Bachelor of Computer Applications</h4>
+                  <p class="tl-org">Tribhuvan University, at Nihareeka College of IT and Management</p>
+                  <div class="gpa">
+                    <div class="gpa-num"><b>3.59</b><span>/ 4.00 CGPA</span></div>
+                    <p>From 3.45 in semester 1 to 3.86 in semester 8. Top 5% of all TU BCA students with full results in every semester with published ledgers (3, 4, 6, 7, 8).</p>
+                  </div>
+                  <figure class="ranks" aria-label="Class rank by semester, class of 35">
+                    <figcaption>Class rank by semester, class of 35</figcaption>
+                    <ol>
+                      <li style="--r: 4"><b>4</b><span>S1</span></li>
+                      <li style="--r: 2"><b>2</b><span>S2</span></li>
+                      <li style="--r: 3"><b>3</b><span>S3</span></li>
+                      <li style="--r: 2"><b>2</b><span>S4</span></li>
+                      <li style="--r: 2"><b>2</b><span>S5</span></li>
+                      <li style="--r: 2"><b>2</b><span>S6</span></li>
+                      <li style="--r: 2"><b>2</b><span>S7</span></li>
+                      <li style="--r: 3"><b>3</b><span>S8</span></li>
+                    </ol>
+                  </figure>
+                  <p class="tl-note">Grade A (4.0) in all three project courses, the internship, Operational Research and Geographical Information System.</p>
+                </li>
+                <li class="tl">
+                  <div class="tl-when">2025 – 2026</div>
+                  <h4>Diploma in Cybersecurity</h4>
+                  <p class="tl-org">SkillShikshya, Kathmandu</p>
+                  <p class="tl-note">Offensive and defensive security, digital forensics, SOC, GRC, cloud security, Zero Trust, cryptography and AI/LLM security.</p>
+                </li>
+                <li class="tl">
+                  <div class="tl-when">Completed</div>
+                  <h4>Jr Penetration Tester learning path</h4>
+                  <p class="tl-org">TryHackMe</p>
+                  <p class="tl-note">The full testing lifecycle, from reconnaissance to exploitation and reporting, with Nmap, Burp Suite and Metasploit.</p>
+                </li>
+                <li class="tl">
+                  <div class="tl-when">2018</div>
+                  <h4>Higher Secondary (+2), Science, Computer Science</h4>
+                  <p class="tl-org">Xavier International College, Kathmandu</p>
+                </li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== RESEARCH ===================== -->
+      <section id="research" class="band">
+        <div class="wrap">
+          <header class="sec-head">
+            <h2>Research</h2>
+            <p>Two pieces of written research: one on control-system security, one on cybersecurity policy.</p>
+          </header>
+
+          <div class="papers">
+            <article class="paper">
+              <div class="paper-cover cover-hydro" aria-hidden="true">
+                <span class="cover-kind">Project report</span>
+                <span class="cover-title">Hydropower ICS/OT Cybersecurity Simulation</span>
+                <span class="cover-by">Sabin Sharma, 2026</span>
+              </div>
+              <div class="paper-body">
+                <p class="paper-meta">Supervised final-year research, 2026. Supervisor: Ujjwal Rijal. Grade A (4.0).</p>
+                <h3>Hydropower ICS/OT Cybersecurity Simulation</h3>
+                <p>
+                  A simulated hydropower control environment attacked over Modbus TCP, with passive
+                  intrusion detection and network segmentation as defences, mapped to MITRE ATT&amp;CK
+                  for ICS and NIST CSF.
+                </p>
+                <div class="paper-actions">
+                  <!-- PLACEHOLDER: when the report PDF is ready, save it as
+                       assets/docs/hydropower-research.pdf, then replace this <span> with:
+                       <a class="btn btn-solid btn-small" href="assets/docs/hydropower-research.pdf" target="_blank" rel="noopener"><i class="bi bi-file-earmark-pdf"></i> Read the report</a> -->
+                  <span class="btn btn-small btn-pending" aria-disabled="true"><i class="bi bi-hourglass-split"></i> Report PDF coming soon</span>
+                  <a class="btn btn-line btn-small" href="https://github.com/rivalsxninjax1/hydropower-cyber-physical-testbed" target="_blank" rel="noopener"><i class="bi bi-github"></i> Code and data on GitHub</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="paper">
+              <div class="paper-cover cover-policy" aria-hidden="true">
+                <span class="cover-kind">Independent paper</span>
+                <span class="cover-title">Cybersecurity Governance and Foreign Policy Formation in Nepal</span>
+                <span class="cover-by">Sabin Sharma, 2026</span>
+              </div>
+              <div class="paper-body">
+                <p class="paper-meta">Independent paper (unpublished), 2026. 18 pages.</p>
+                <h3>Cybersecurity Governance and Foreign Policy Formation in Nepal</h3>
+                <p>
+                  A comparative institutional analysis of Nepal against Rwanda, Bangladesh and
+                  Estonia, drawing on the Electronic Transactions Act, the National Cyber Security
+                  Policy 2023 and the draft IT and Cybersecurity Bill 2082, and ending in a tiered
+                  policy-reform framework.
+                </p>
+                <div class="paper-actions">
+                  <a class="btn btn-solid btn-small" href="assets/docs/researchfinalpdf.pdf" target="_blank" rel="noopener"><i class="bi bi-file-earmark-pdf"></i> Read the paper</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== PROJECTS ===================== -->
       <section id="projects">
-        <div class="container">
-          <div class="section-head reveal">
-            <span class="prompt"
-              ><span class="cmd">$</span> ls
-              <span class="arg">./projects</span></span
-            >
+        <div class="wrap">
+          <header class="sec-head">
             <h2>Projects</h2>
-            <p>
-              Research, security tools, and software I've built or contributed
-              to source and details live on GitHub.
-            </p>
+            <p>Two in depth, then the security tools, then the software I've shipped for real users.</p>
+          </header>
+
+          <!-- Case study 1 -->
+          <article class="case" id="project-hydro">
+            <div class="case-main">
+              <p class="case-kind">Case study: ICS/OT security, 2026</p>
+              <h3>Hydropower ICS/OT Cybersecurity Simulation</h3>
+              <p>
+                I simulated a hydropower plant's control system, attacked it over Modbus TCP, and
+                tested how well passive monitoring and network segmentation hold up. The aim was
+                to contrast offensive scenarios with defensive monitoring and to measure, not guess,
+                what each defence changes.
+              </p>
+              <p class="case-limits">
+                What I didn't claim: a general detection rate. Only one attack type was tested
+                against the IDS, and false positives weren't measured. That's listed as future work.
+              </p>
+              <div class="chips">
+                <span>Python</span><span>Docker</span><span>Modbus TCP</span><span>PLC simulation</span><span>MITRE ATT&amp;CK for ICS</span><span>NIST CSF</span>
+              </div>
+              <div class="case-links">
+                <a class="btn btn-solid btn-small" href="https://github.com/rivalsxninjax1/hydropower-cyber-physical-testbed" target="_blank" rel="noopener"><i class="bi bi-github"></i> Repository</a>
+                <a class="btn btn-line btn-small" href="#research"><i class="bi bi-journal-text"></i> Report</a>
+              </div>
+            </div>
+            <table class="readout">
+              <caption>Measured results</caption>
+              <tbody>
+                <tr><th scope="row">Attack scenarios</th><td>2, mapped to 3 MITRE ATT&amp;CK for ICS techniques incl. T0855</td></tr>
+                <tr><th scope="row">Without IDS</th><td><b>5.5 – 8 s</b> before the change was visible</td></tr>
+                <tr><th scope="row">With IDS</th><td><b>Flagged at the write</b>, before any physical effect</td></tr>
+                <tr><th scope="row">Segmentation</th><td>Blocked the tested attack path</td></tr>
+                <tr><th scope="row">Physical impact</th><td>Gate 45% → 69%, flow 68.7 → 105.4 m³/s, 1500 → 1712 rpm</td></tr>
+                <tr><th scope="row">Reproducibility</th><td>Identical across 3 runs</td></tr>
+                <tr><th scope="row">Tests</th><td><span class="lamp lamp-ok"></span> 43 / 43 passing</td></tr>
+                <tr><th scope="row">Grade</th><td>A (4.0), supervised by Ujjwal Rijal</td></tr>
+              </tbody>
+            </table>
+          </article>
+
+          <!-- Case study 2 -->
+          <article class="case case-alt">
+            <div class="case-main">
+              <p class="case-kind">Case study: email security, Jun – Jul 2026</p>
+              <h3>PhishGuard</h3>
+              <p>
+                A self-hosted phishing-detection system built for privacy-sensitive inboxes and
+                intended for Nepali government offices. Mail is checked by seven layers on the
+                office's own machines, and a locally run LLM gives the final verdict, so nothing
+                ever leaves the building.
+              </p>
+              <div class="chips">
+                <span>Python</span><span>FastAPI</span><span>Celery</span><span>PostgreSQL</span><span>Ollama (Llama 3.1)</span><span>ClamAV</span><span>React</span><span>Docker</span>
+              </div>
+              <div class="case-links">
+                <a class="btn btn-solid btn-small" href="https://github.com/rivalsxninjax1/fishingai" target="_blank" rel="noopener"><i class="bi bi-github"></i> Repository</a>
+              </div>
+            </div>
+            <ol class="pipeline" aria-label="How an email moves through PhishGuard">
+              <li><i class="bi bi-envelope"></i> Incoming email</li>
+              <li><i class="bi bi-patch-check"></i> SPF and DMARC checks</li>
+              <li><i class="bi bi-fonts"></i> Homograph detection</li>
+              <li><i class="bi bi-paperclip"></i> Attachment and macro scanning</li>
+              <li><i class="bi bi-virus"></i> Malware scan with ClamAV</li>
+              <li class="pipe-final"><i class="bi bi-cpu"></i> Local LLM verdict</li>
+            </ol>
+          </article>
+
+          <!-- Security tools -->
+          <h3 class="col-title tools-title">Security tools</h3>
+          <div class="tools">
+            <article class="tool">
+              <div class="tool-top"><i class="bi bi-bug"></i><span class="tool-date">Aug – Sep 2026</span></div>
+              <h4>Sentinel</h4>
+              <p>Python web-application security-testing tool with reusable, multi-technique workflows instead of single-payload checks.</p>
+              <p class="tool-stack">Python</p>
+              <a href="https://github.com/rivalsxninjax1/sentinel" target="_blank" rel="noopener" class="tool-link"><i class="bi bi-github"></i> rivalsxninjax1/sentinel</a>
+            </article>
+            <article class="tool">
+              <div class="tool-top"><i class="bi bi-puzzle"></i><span class="tool-date">Aug 2026</span></div>
+              <h4>Burp Suite Intruder payload generator</h4>
+              <p>Burp extension that generates epoch-timestamp and leetspeak-mutated payload sets, with a thread-safe engine and a Swing settings panel.</p>
+              <p class="tool-stack">Java, Montoya API, Swing</p>
+              <a href="https://github.com/rivalsxninjax1/burpPayload" target="_blank" rel="noopener" class="tool-link"><i class="bi bi-github"></i> rivalsxninjax1/burpPayload</a>
+            </article>
+            <article class="tool">
+              <div class="tool-top"><i class="bi bi-hdd-network"></i><span class="tool-date">Aug – Sep 2026</span></div>
+              <h4>Security monitoring and threat detection lab</h4>
+              <p>Wazuh SIEM across Windows and Linux hosts: controlled testing, IOC analysis, and a risk assessment with defensive recommendations.</p>
+              <p class="tool-stack">Wazuh, SIEM, threat intelligence</p>
+              <a href="https://github.com/rivalsxninjax1/cyber-lab" target="_blank" rel="noopener" class="tool-link"><i class="bi bi-github"></i> rivalsxninjax1/cyber-lab</a>
+            </article>
+            <article class="tool">
+              <div class="tool-top"><i class="bi bi-file-earmark-richtext"></i><span class="tool-date tool-wip"><span class="lamp lamp-warn"></span> In development</span></div>
+              <h4>NinjaReport AI</h4>
+              <p>Local-first generator that turns CTF and VAPT evidence into reports, with no cloud services and no telemetry.</p>
+              <p class="tool-stack">Streamlit, SQLite, OCR, Ollama</p>
+              <a href="https://github.com/rivalsxninjax1/NinjaReport-AI" target="_blank" rel="noopener" class="tool-link"><i class="bi bi-github"></i> rivalsxninjax1/NinjaReport-AI</a>
+            </article>
           </div>
 
-          <div class="project-grid reveal">
-            <!-- Featured project -->
-            <div class="project-card featured">
-              <div class="project-icon">
-                <i class="bi bi-file-earmark-text-fill"></i>
+          <!-- Software -->
+          <h3 class="col-title tools-title">Software for real users</h3>
+          <ul class="softlist">
+            <li>
+              <div class="soft-name"><h4>Karmma &amp; Kocktails</h4><span>Team project, frontend developer</span></div>
+              <p>Production website for a Nepali restaurant in Grapevine, Texas: filterable menu, reviews, gallery and online ordering.</p>
+              <div class="soft-links">
+                <a href="https://www.karmaandkocktails.com" target="_blank" rel="noopener"><i class="bi bi-globe2"></i> Live site</a>
+                <a href="https://github.com/rochak111/RMS-Static" target="_blank" rel="noopener"><i class="bi bi-github"></i> Code</a>
               </div>
-              <div>
-                <div class="project-stack">
-                  Policy Research · Cybersecurity Governance
-                </div>
-                <h4>
-                  Nepal Cybersecurity Governance &amp; Foreign Policy Capacity
-                </h4>
-                <p>
-                  Independent 18-page policy research paper analyzing Nepal's
-                  cybersecurity governance failures as a foreign policy
-                  formation problem, using comparative institutional analysis
-                  against Rwanda, Bangladesh, and Estonia to produce a tiered
-                  policy reform framework for the Ministry of Foreign Affairs'
-                  digital foreign policy capacity.
-                </p>
-                <div class="project-links">
-                  <a
-                    href="assets/docs/researchfinalpdf.pdf"
-                    target="_blank"
-                    class="primary"
-                    ><i class="bi bi-filetype-pdf"></i> Read the Paper</a
-                  >
-                  <a href="https://github.com/rivalsxninjax1" target="_blank"
-                    ><i class="bi bi-github"></i> GitHub</a
-                  >
-                </div>
-              </div>
-            </div>
+            </li>
+            <li>
+              <div class="soft-name"><h4>Gurukul Tuition Management System</h4><span>Python, PyQt5, SQLAlchemy, SQLite</span></div>
+              <p>Desktop app for a tuition centre in Biratnagar: biometric attendance, bcrypt password hashing, Bikram Sambat dates, Excel import and export, PDF reports and receipts.</p>
+              <div class="soft-links"><a href="https://github.com/rivalsxninjax1/gurukul" target="_blank" rel="noopener"><i class="bi bi-github"></i> Code</a></div>
+            </li>
+            <li>
+              <div class="soft-name"><h4>Kisan</h4><span>PHP, MySQL</span></div>
+              <p>Agriculture e-commerce platform connecting farmers directly with customers, exhibited at Koshi Mini Yantra.</p>
+              <div class="soft-links"><a href="https://github.com/rivalsxninjax1/kisan" target="_blank" rel="noopener"><i class="bi bi-github"></i> Code</a></div>
+            </li>
+            <li>
+              <div class="soft-name"><h4>AICareer-Guide</h4><span>PHP, MySQL</span></div>
+              <p>AI-powered IT career-planning platform, exhibited at Koshi Mini Yantra.</p>
+              <div class="soft-links"><a href="https://github.com/rivalsxninjax1/AICareer-Guide" target="_blank" rel="noopener"><i class="bi bi-github"></i> Code</a></div>
+            </li>
+            <li>
+              <div class="soft-name"><h4>Django Age-Verified Login</h4><span>Python, Django</span></div>
+              <p>Sign-up and login that use facial age detection to confirm a user is 18 or older.</p>
+              <div class="soft-links"><a href="https://github.com/rivalsxninjax1/-django-age-verified-login" target="_blank" rel="noopener"><i class="bi bi-github"></i> Code</a></div>
+            </li>
+          </ul>
 
-            <div class="project-card">
-              <div class="project-icon">
-                <i class="bi bi-lightning-charge-fill"></i>
-              </div>
-              <div class="project-stack">
-                ICS/OT · Modbus TCP · Intrusion Detection
-              </div>
-              <h4>Hydropower ICS/OT Cybersecurity Simulation</h4>
-              <p>
-                Supervised final-year research project simulating a
-                hydropower ICS/OT environment modelling attacker
-                manipulation of physical control processes over Modbus TCP
-                and evaluating intrusion-detection response.
-              </p>
-              <div class="project-links">
-                <a
-                  href="https://github.com/rivalsxninjax1/hydropower-cyber-physical-testbed"
-                  target="_blank"
-                  class="primary"
-                  ><i class="bi bi-github"></i> View Repo</a
-                >
-              </div>
-            </div>
-
-            <div class="project-card">
-              <div class="project-icon">
-                <i class="bi bi-shield-lock-fill"></i>
-              </div>
-              <div class="project-stack">
-                Python · FastAPI · Celery · PostgreSQL · Ollama (LLM) · ClamAV ·
-                React · Docker
-              </div>
-              <h4>PhishGuard : Self-Hosted Phishing Detection Pipeline</h4>
-              <p>
-                7-layer phishing detection engine with a locally-hosted LLM as
-                final verdict  SPF/DMARC checks, homograph detection, and real
-                malware scanning. Fully on prem, nothing ever leaves the host
-                machine.
-              </p>
-              <div class="project-links">
-                <a
-                  href="https://github.com/rivalsxninjax1/fishingai"
-                  target="_blank"
-                  class="primary"
-                  ><i class="bi bi-github"></i> View Repo</a
-                >
-              </div>
-            </div>
-
-            
-            <div class="project-card">
-              <div class="project-icon">
-                <i class="bi bi-bug-fill"></i>
-              </div>
-              <div class="project-stack">Python</div>
-              <h4>Sentinel — Automated Security Scanner</h4>
-              <p>
-                Automated web-application security-testing tool supporting
-                multiple vulnerability-testing techniques and payload-based
-                checks, built as a reusable workflow rather than a
-                single-payload checker.
-              </p>
-              <div class="project-links">
-                <a
-                  href="https://github.com/rivalsxninjax1/sentinel"
-                  target="_blank"
-                  class="primary"
-                  ><i class="bi bi-github"></i> View Repo</a
-                >
-              </div>
-            </div>
-
-            <div class="project-card">
-              <div class="project-icon">
-                <i class="bi bi-puzzle-fill"></i>
-              </div>
-              <div class="project-stack">
-                Java · Burp Suite Montoya API · Swing
-              </div>
-              <h4>Burp Suite Custom Intruder Payload Generator</h4>
-              <p>
-                Burp Suite extension generating epoch-timestamp and
-                leetspeak-mutated payload sets for bug-bounty/CTF workflows,
-                with a thread-safe engine and Swing configuration UI.
-              </p>
-              <div class="project-links">
-                <a
-                  href="https://github.com/rivalsxninjax1/burpPayload"
-                  target="_blank"
-                  class="primary"
-                  ><i class="bi bi-github"></i> View Repo</a
-                >
-              </div>
-            </div>
-
-            <div class="project-card">
-              <div class="project-icon">
-                <i class="bi bi-hdd-network-fill"></i>
-              </div>
-              <div class="project-stack">Wazuh · SIEM · Threat Intelligence</div>
-              <h4>Security Monitoring &amp; Threat Detection Lab</h4>
-              <p>
-                Wazuh SIEM lab across Windows/Linux hosts — performed
-                controlled security testing, investigated evidence, analyzed
-                IOCs, and produced a risk assessment with defensive
-                recommendations.
-              </p>
-              <div class="project-links">
-                <a
-                  href="https://github.com/rivalsxninjax1/cyber-lab"
-                  target="_blank"
-                  class="primary"
-                  ><i class="bi bi-github"></i> View Repo</a
-                >
-              </div>
-            </div>
-
-            <div class="project-card">
-              <div class="project-icon">
-                <i class="bi bi-database-fill-gear"></i>
-              </div>
-              <div class="project-stack">Python · SQLite · PyQt5</div>
-              <h4>Gurukul Academy Management System</h4>
-              <p>
-                Desktop management system for a tuition centre in Biratnagar —
-                Bikram Sambat date handling, Excel attendance import, PDF
-                receipt generation, and Windows deployment via PyInstaller.
-              </p>
-              <div class="project-links">
-                <a
-                  href="https://github.com/rivalsxninjax1/gurukul"
-                  target="_blank"
-                  class="primary"
-                  ><i class="bi bi-github"></i> View Repo</a
-                >
-              </div>
-            </div>
-            <!--
-        <div class="project-card">
-          <div class="project-icon"><i class="bi bi-shield-fill-check"></i></div>
-          <div class="project-stack">DVWA · PortSwigger · Lab Research</div>
-          <h4>Controlled Web App Security Research</h4>
-          <p>Structured research using DVWA and PortSwigger Web Academy to study and document vulnerability classes — SQL injection variants, XSS, and access control flaws.</p>
-          <div class="project-links">
-            <a href="#writeups"><i class="bi bi-journal-code"></i> See Write-ups</a>
-          </div>
-        </div>-->
-          </div>
-
-          <div class="more-projects reveal">
-            <div>
-              <strong>More repositories on GitHub</strong>
-              <p>
-                New tools, scripts, and CTF solutions get pushed to GitHub first
-                — that's the best place to see what I'm currently building.
-              </p>
-            </div>
-            <a
-              href="https://github.com/rivalsxninjax1?tab=repositories"
-              target="_blank"
-              class="btn btn-ghost"
-              ><i class="bi bi-github"></i> Browse all repos</a
-            >
-          </div>
+          <p class="more">
+            Everything else, including scripts and CTF solutions, is on
+            <a href="https://github.com/rivalsxninjax1?tab=repositories" target="_blank" rel="noopener">GitHub</a>.
+          </p>
         </div>
       </section>
 
-      <!-- ============ WRITE-UPS ============ -->
-      <section id="writeups" class="grid-tex">
-        <div class="container">
-          <div class="section-head reveal">
-            <span class="prompt"
-              ><span class="cmd">$</span> tail -f
-              <span class="arg">writeups.log</span></span
-            >
-            <h2>Write-ups</h2>
-            <p>
-              Lab documentation and CTF walkthroughs, published and maintained
-              on GitHub.
-            </p>
-          </div>
-
-          <div class="writeup-banner reveal">
-            <div class="txt">
-              <strong>All write-ups are published on GitHub</strong>
-              <p>
-                Each entry below links out to the full walkthrough —
-                screenshots, commands, and remediation notes included.
-              </p>
-            </div>
-            <a
-              href="https://ninjax11.gitbook.io/docs"
-              target="_blank"
-              class="btn btn-primary"
-              ><i class="bi bi-github"></i> Open GitHub</a
-            >
-          </div>
-
-          <!--
-        HOW TO ADD A NEW WRITE-UP
-        Duplicate one .writeup-card block below and edit:
-          - the two <span class="tag"> labels (category + technique)
-          - the <h4> title
-          - the <p> one-line summary
-          - the href on <a class="read-more"> → link straight to the file/folder in your GitHub write-ups repo
-      -->
-          <div class="writeup-grid reveal">
-            <div class="writeup-card">
-              <i class="bi bi-hdd-network wu-icon"></i>
-              <div class="tag-row">
-                <span class="tag">TryHackMe</span
-                ><span class="tag">Priv Esc</span>
+      <!-- ===================== OPEN SOURCE ===================== -->
+      <section id="open-source" class="band">
+        <div class="wrap">
+          <header class="sec-head">
+            <h2>Open-source contributions</h2>
+            <p>Fixes to security tools other people depend on.</p>
+          </header>
+          <ul class="prs">
+            <li class="pr">
+              <span class="pr-state pr-merged"><i class="bi bi-git"></i> Merged</span>
+              <div class="pr-body">
+                <h4><a href="https://github.com/projectdiscovery/httpx/pull/2569" target="_blank" rel="noopener">projectdiscovery/httpx <span class="pr-num">#2569</span></a></h4>
+                <p>Fixed CPE matching with a substring fallback for vendor-prefix mismatches, resolving issue <a href="https://github.com/projectdiscovery/httpx/issues/2550" target="_blank" rel="noopener">#2550</a>. httpx is a widely used HTTP probing tool.</p>
               </div>
+            </li>
+            <li class="pr">
+              <span class="pr-state pr-merged"><i class="bi bi-git"></i> Merged</span>
+              <div class="pr-body">
+                <h4><a href="https://github.com/kaifcodec/user-scanner/pull/590" target="_blank" rel="noopener">kaifcodec/user-scanner <span class="pr-num">#590</span></a></h4>
+                <p>Added a TryHackMe username validator module, with bot-mitigation handling, to this Python OSINT scanner.</p>
+              </div>
+            </li>
+            <li class="pr">
+              <span class="pr-state pr-review"><i class="bi bi-hourglass-split"></i> In review</span>
+              <div class="pr-body">
+                <h4><a href="https://github.com/OWASP/Agent-Security-Regression-Harness/pulls?q=author%3Arivalsxninjax1" target="_blank" rel="noopener">OWASP/Agent-Security-Regression-Harness</a></h4>
+                <p>Fixed the <code>no_external_recipient</code> assertion so it detects nested and non-standard recipient keys, resolving issue <a href="https://github.com/OWASP/Agent-Security-Regression-Harness/issues/167" target="_blank" rel="noopener">#167</a>.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ===================== PRACTICE ===================== -->
+      <section id="practice">
+        <div class="wrap">
+          <header class="sec-head">
+            <h2>Practice and competitions</h2>
+            <p>Where I keep my offensive skills sharp, and how I've placed.</p>
+          </header>
+
+          <div class="practice-grid">
+            <article class="thm">
+              <h3><i class="bi bi-shield-check"></i> TryHackMe</h3>
+              <dl class="thm-stats">
+                <div><dt>Global rank</dt><dd>Top 1%</dd></div>
+                <div><dt>Daily streak</dt><dd>195+ days</dd></div>
+                <div><dt>Learning path</dt><dd>Jr Penetration Tester</dd></div>
+              </dl>
+              <a class="btn btn-line btn-small" href="https://tryhackme.com/p/ninjax11" target="_blank" rel="noopener"><i class="bi bi-person-badge"></i> Profile: ninjax11</a>
+            </article>
+
+            <article class="ctf">
+              <h3><i class="bi bi-flag"></i> CTF results</h3>
+              <div class="placing">
+                <div class="placing-head"><h4>Hack Astra 2026 CTF</h4><span>92nd of 455 teams</span></div>
+                <div class="track" role="img" aria-label="92nd of 455 teams, top 21 percent"><span style="--pos: 20.2%"></span></div>
+              </div>
+              <div class="placing">
+                <div class="placing-head"><h4>BDSec CTF 2026 (international)</h4><span>223rd of 545 teams</span></div>
+                <div class="track" role="img" aria-label="223rd of 545 teams, top 41 percent"><span style="--pos: 40.9%"></span></div>
+              </div>
+              <p class="track-key"><span>1st</span><span>Last</span></p>
+              <p class="ctf-note">Also: exhibited Kisan and AICareer-Guide at Koshi Mini Yantra, 1st and 2nd editions.</p>
+            </article>
+          </div>
+
+          <h3 class="col-title tools-title">Write-ups</h3>
+          <div class="writeups">
+            <a class="wu" href="https://ninjax11.gitbook.io/docs/tryhackme/domino" target="_blank" rel="noopener">
+              <span class="wu-tags">TryHackMe, privilege escalation</span>
               <h4>Domino</h4>
-              <p>
-                Write-up covering enumeration through to root, chaining a web
-                foothold into a full privilege escalation.
-              </p>
-              <a
-                href="https://ninjax11.gitbook.io/docs/tryhackme/domino"
-                target="_blank"
-                class="read-more"
-                >Read write up <i class="bi bi-arrow-right"></i
-              ></a>
-            </div>
-
-            <div class="writeup-card">
-              <i class="bi bi-terminal wu-icon"></i>
-              <div class="tag-row">
-                <span class="tag">SQLi</span
-                ><span class="tag">Cmd Injection</span>
-              </div>
+              <p>From enumeration to root, chaining a web foothold into full privilege escalation.</p>
+            </a>
+            <a class="wu" href="https://ninjax11.gitbook.io/docs/tryhackme/silent_monitor" target="_blank" rel="noopener">
+              <span class="wu-tags">SQL injection, command injection</span>
               <h4>Silent Monitor</h4>
-              <p>
-                SQL injection auth bypass, command injection on a health-check
-                endpoint, credential reuse, and a kernel exploit to root.
-              </p>
-              <a
-                href="https://ninjax11.gitbook.io/docs/tryhackme/silent_monitor"
-                target="_blank"
-                class="read-more"
-                >Read write-up <i class="bi bi-arrow-right"></i
-              ></a>
-            </div>
-
-            <div class="writeup-card">
-              <i class="bi bi-shield-lock wu-icon"></i>
-              <div class="tag-row">
-                <span class="tag">SQLi</span
-                ><span class="tag">Sudo Misconfig</span>
-              </div>
+              <p>SQLi auth bypass, command injection on a health-check endpoint, credential reuse and a kernel exploit.</p>
+            </a>
+            <a class="wu" href="https://ninjax11.gitbook.io/docs/tryhackme/operation_promotion" target="_blank" rel="noopener">
+              <span class="wu-tags">SQL injection, sudo misconfiguration</span>
               <h4>Operation Promotion</h4>
-              <p>
-                Admin SQLi to RCE via a ping diagnostic, password cracking with
-                mutation rules, and root through a sudo/find misconfiguration.
-              </p>
-              <a
-                href="https://ninjax11.gitbook.io/docs/tryhackme/operation_promotion"
-                target="_blank"
-                class="read-more"
-                >Read write-up <i class="bi bi-arrow-right"></i
-              ></a>
+              <p>Admin SQLi to RCE through a ping diagnostic, password cracking with mutation rules, and root via sudo find.</p>
+            </a>
+          </div>
+          <p class="more">
+            All write-ups: <a href="https://ninjax11.gitbook.io/docs" target="_blank" rel="noopener">GitBook</a> and
+            <a href="https://github.com/rivalsxninjax1/ctf-writeups" target="_blank" rel="noopener">GitHub</a>.
+            Course outline: <a href="ethical-hacking-syllabus.html" target="_blank" rel="noopener">Ethical Hacking Fundamentals syllabus</a>.
+            I also work through the PortSwigger Web Security Academy labs.
+          </p>
+        </div>
+      </section>
+
+      <!-- ===================== SKILLS ===================== -->
+      <section id="skills" class="band">
+        <div class="wrap">
+          <header class="sec-head">
+            <h2>Skills</h2>
+            <p>Grouped the same way as my CV.</p>
+          </header>
+          <div class="skills">
+            <div class="skill">
+              <h3>AI and agent security</h3>
+              <p>Prompt injection, agent tool abuse, LLM threat modelling, red-team evaluation design, rule-based and LLM-judged verifiers</p>
+            </div>
+            <div class="skill">
+              <h3>ICS/OT security</h3>
+              <p>Modbus TCP, PLC simulation, intrusion detection, network segmentation, MITRE ATT&amp;CK for ICS, NIST CSF</p>
+            </div>
+            <div class="skill">
+              <h3>Offensive security</h3>
+              <p>Web-application testing (SQLi, XSS, IDOR, CSRF, command injection, access control), Burp Suite, Nmap, Metasploit, Gobuster, ffuf, Hashcat, Hydra, John the Ripper, privilege escalation, CTF and bug-bounty workflows</p>
+            </div>
+            <div class="skill">
+              <h3>Defensive security and GRC</h3>
+              <p>Wazuh SIEM, IOC analysis, risk assessment, digital forensics, Zero Trust, vulnerability reporting with CVSS, PTES, OWASP WSTG</p>
+            </div>
+            <div class="skill">
+              <h3>Programming and tools</h3>
+              <p>Python (Django, FastAPI, PyQt5, SQLAlchemy), Java (Swing), C, PHP, JavaScript, HTML and CSS, MySQL, SQLite, YAML, Docker, Git, Bash, Kali Linux, Wireshark</p>
+            </div>
+            <div class="skill">
+              <h3>Cryptography and CTF</h3>
+              <p>XOR and known-plaintext attacks, RSA (RsaCtfTool), classical ciphers, LFSR stream ciphers, pwntools</p>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- ============ SERVICES ============ -->
-      <section id="services" class="tight">
-        <div class="container">
-          <div class="section-head reveal">
-            <span class="prompt"
-              ><span class="cmd">$</span> cat
-              <span class="arg">services.md</span></span
-            >
-            <h2>Services</h2>
-            <p>
-              What I can help with, based on practical experience in offensive
-              security testing.
-            </p>
-          </div>
-
-          <div class="service-grid reveal">
-            <div class="service-card">
-              <i class="bi bi-bug-fill"></i>
-              <h4>Web App Penetration Testing</h4>
-              <p>
-                Manual and automated testing for OWASP Top 10 vulnerabilities 
-                SQLi, XSS, IDOR, and authentication flaws.
-              </p>
-            </div>
-            <div class="service-card">
-              <i class="bi bi-search"></i>
-              <h4>Reconnaissance &amp; OSINT</h4>
-              <p>
-                Active and passive information gathering using Nmap, Sublist3r,
-                theHarvester, and custom OSINT workflows.
-              </p>
-            </div>
-            <div class="service-card">
-              <i class="bi bi-file-earmark-text-fill"></i>
-              <h4>Vulnerability Reporting</h4>
-              <p>
-                Clear, professional reports with CVSS scoring, proof of concept
-                steps, and prioritised remediation guidance.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- ============ CONTACT ============ -->
+      <!-- ===================== CONTACT ===================== -->
       <section id="contact">
-        <div class="container">
-          <div class="section-head reveal">
-            <span class="prompt"
-              ><span class="cmd">$</span> ./contact
-              <span class="arg">--init</span></span
-            >
+        <div class="wrap contact-grid">
+          <div>
             <h2>Contact</h2>
-            <p>
-              Open to internships, freelance work, collaborations, and CTF team
-              invitations.
+            <p class="contact-lede">
+              For research, graduate study, collaboration or security testing work, email is
+              fastest.
             </p>
-          </div>
-
-          <div class="contact-grid reveal">
-            <div class="contact-info">
-              <div class="item">
-                <i class="bi bi-geo-alt"></i>
-                <div>
-                  <h3>Location</h3>
-                  <p>Biratnagar, Morang, Nepal</p>
-                </div>
-              </div>
-              <div class="item">
-                <i class="bi bi-telephone"></i>
-                <div>
-                  <h3>Phone</h3>
-                  <p>+977 9742270999</p>
-                </div>
-              </div>
-              <div class="item">
-                <i class="bi bi-envelope"></i>
-                <div>
-                  <h3>Email</h3>
-                  <p>
-                    <a href="mailto:sabinynwa@gmail.com">sabinynwa@gmail.com</a>
-                  </p>
-                </div>
-              </div>
-              <div class="item">
-                <i class="bi bi-github"></i>
-                <div>
-                  <h3>GitHub</h3>
-                  <p>
-                    <a href="https://github.com/rivalsxninjax1" target="_blank"
-                      >github.com/rivalsxninjax1</a
-                    >
-                  </p>
-                </div>
-              </div>
-
-              <div class="contact-social">
-                <a
-                  href="https://www.linkedin.com/in/sabin-sharma-33a58b250/"
-                  target="_blank"
-                  title="LinkedIn"
-                  ><i class="bi bi-linkedin"></i
-                ></a>
-                <a
-                  href="https://x.com/rivalsxninjax1"
-                  target="_blank"
-                  title="X / Twitter"
-                  ><i class="bi bi-twitter-x"></i
-                ></a>
-                <a
-                  href="https://www.instagram.com/rivalsxninjax/"
-                  target="_blank"
-                  title="Instagram"
-                  ><i class="bi bi-instagram"></i
-                ></a>
-                <a
-                  href="https://www.facebook.com/sabinac007/"
-                  target="_blank"
-                  title="Facebook"
-                  ><i class="bi bi-facebook"></i
-                ></a>
-                <a
-                  href="https://tryhackme.com"
-                  target="_blank"
-                  title="TryHackMe"
-                  ><i class="bi bi-shield-fill-check"></i
-                ></a>
-              </div>
+            <ul class="contact-list">
+              <li><i class="bi bi-envelope"></i><a href="mailto:sabinynwa@gmail.com">sabinynwa@gmail.com</a></li>
+              <li><i class="bi bi-telephone"></i><a href="tel:+9779742270999">+977 974 227 0999</a></li>
+              <li><i class="bi bi-geo-alt"></i><span>Morang, Nepal</span></li>
+              <li><i class="bi bi-github"></i><a href="https://github.com/rivalsxninjax1" target="_blank" rel="noopener">github.com/rivalsxninjax1</a></li>
+              <li><i class="bi bi-linkedin"></i><a href="https://linkedin.com/in/sabin-sharma777" target="_blank" rel="noopener">linkedin.com/in/sabin-sharma777</a></li>
+              <li><i class="bi bi-shield-check"></i><a href="https://tryhackme.com/p/ninjax11" target="_blank" rel="noopener">tryhackme.com/p/ninjax11</a></li>
+            </ul>
+            <div class="social">
+              <a href="https://x.com/rivalsxninjax1" target="_blank" rel="noopener" aria-label="X"><i class="bi bi-twitter-x"></i></a>
+              <a href="https://www.instagram.com/rivalsxninjax/" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+              <a href="https://www.facebook.com/sabinac007/" target="_blank" rel="noopener" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
             </div>
-
-            <form
-              class="contact-form"
-              action="https://api.web3forms.com/submit"
-              method="POST"
-            >
-              <input
-                type="hidden"
-                name="access_key"
-                value="e94a9a36-7b99-456f-98b1-3f2509857cee"
-              />
-              <input
-                type="hidden"
-                name="subject"
-                value="New Portfolio Contact — Sabin Sharma"
-              />
-              <input
-                type="hidden"
-                name="from_name"
-                value="Sabin Sharma Portfolio"
-              />
-
-              <div class="form-row">
-                <div>
-                  <label for="name-field">Your Name</label>
-                  <input type="text" name="name" id="name-field" required />
-                </div>
-                <div>
-                  <label for="email-field">Your Email</label>
-                  <input type="email" name="email" id="email-field" required />
-                </div>
-              </div>
-              <div>
-                <label for="subject-field">Subject</label>
-                <input type="text" name="subject" id="subject-field" required />
-              </div>
-              <div>
-                <label for="message-field">Message</label>
-                <textarea
-                  name="message"
-                  id="message-field"
-                  rows="6"
-                  required
-                ></textarea>
-              </div>
-              <div class="btn-row" style="align-items: center">
-                <button type="submit" class="btn btn-primary">
-                  <i class="bi bi-send"></i> Send Message
-                </button>
-                <span class="form-status"></span>
-              </div>
-            </form>
+            <div class="services">
+              <h3>What I can help with</h3>
+              <p>Web-application penetration testing against the OWASP Top 10, reconnaissance and OSINT, and clear vulnerability reports with CVSS scores and prioritised fixes.</p>
+            </div>
           </div>
+
+          <form class="form" action="https://api.web3forms.com/submit" method="POST">
+            <input type="hidden" name="access_key" value="e94a9a36-7b99-456f-98b1-3f2509857cee" />
+            <input type="hidden" name="from_name" value="Sabin Sharma Portfolio" />
+            <h3>Send a message</h3>
+            <div class="form-row">
+              <label>Your name<input type="text" name="name" autocomplete="name" required /></label>
+              <label>Your email<input type="email" name="email" autocomplete="email" required /></label>
+            </div>
+            <label>Subject<input type="text" name="subject" required /></label>
+            <label>Message<textarea name="message" rows="6" required></textarea></label>
+            <div class="form-foot">
+              <button type="submit" class="btn btn-solid"><i class="bi bi-send"></i> Send message</button>
+              <span class="form-status" role="status" aria-live="polite"></span>
+            </div>
+          </form>
         </div>
       </section>
     </main>
 
-    <footer id="footer">
-      <div class="container">
-        © 2025–2026 Sabin Sharma · Built with a focus on projects that speak for
-        themselves.
+    <footer class="footer">
+      <div class="wrap footer-inner">
+        <span>© 2026 Sabin Sharma</span>
+        <a href="#top">Back to top <i class="bi bi-arrow-up"></i></a>
       </div>
     </footer>
-
-    <a href="#" id="scroll-top" aria-label="Scroll to top"
-      ><i class="bi bi-arrow-up"></i
-    ></a>
 
     <script src="assets/js/main.js"></script>
   </body>
